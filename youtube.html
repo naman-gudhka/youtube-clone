@@ -1,0 +1,296 @@
+<!--Youtube Clone - HTML5 & CSS3-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Youtube.com clone</title>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/general.css">
+        <link rel="stylesheet" href="styles/header.css">
+        <link rel="stylesheet" href="styles/video.css"> 
+        <link rel="stylesheet" href="styles/sidebar.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header class="header">
+            <div class="left-section">
+                <img src="icons/hamburger-menu.svg" class="hamburger-menu">
+                <img src="icons/youtube-logo.svg" class="youtube-logo">
+            </div>
+            <div class="middle-section">
+                <input type="text" placeholder="Search" class="search-bar">
+                <button class="search-button">
+                    <img src="Icons/search.svg" class="search-icon">
+                    <div class="tooltip">Search</div>
+                </button>
+                <button class="voice-search-button">
+                    <img src="Icons/voice-search-icon.svg" class="voice-search-icon">
+                    <div class="tooltip">Search with your voice</div>
+                </button>
+            </div>
+            <div class="right-section">
+                <div class="upload-icon-container">
+                    <img src="Icons/upload.svg" class="upload-icons">
+                    <div class="tooltip">Create</div>
+                </div>
+                <div class="youtube-apps-icons-container">
+                    <img src="Icons/youtube-apps.svg" class="youtube-apps-icons">
+                    <div class="tooltip">Youtube apps</div>
+                </div>
+                <div class="notifications-icon-container">
+                    <img src="Icons/notifications.svg" class="notifications-icons">
+                    <div class="notifications-count">3</div>
+                    <div class="tooltip">Notifications</div>
+                </div>
+                <img src="Icons/image.png" class="current-user-picture">
+            </div>
+        </header>
+
+        <nav class="sidebar">
+            <div class="sidebar-link">
+                <img src="sidebar - symbols/home.svg">
+                <div>Home</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="sidebar - symbols/explore.svg">
+                <div>Explore</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="sidebar - symbols/subscriptions.svg">
+                <div>subscriptions</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="sidebar - symbols/originals.svg">
+                <div>originals</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="sidebar - symbols/youtube-music.svg">
+                <div>YouTube Music</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="sidebar - symbols/library.svg">
+                <div>Library</div>
+            </div>
+        </nav>
+
+        <main>
+        <section class="video-grid">
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=He6ywa_mW7c">
+                <img class="thumbnail" src="Thumbnails/hqdefault.avif">
+            </a>
+            <div class="video-time">07:54</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=He6ywa_mW7c">
+                <img src="channel - pictures/unnamed.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+            <p class="video-title">
+            Progress Update | Bullet Train | MAHSR | January 2026
+        </p>
+        <p class="video-author">
+            NHSRCL India
+        </p>
+        <p class="video-stats">
+            60K views &#183; 3 weeks ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=41iVKxkfxr0&t=1738s">
+                <img class="thumbnail" src="Thumbnails/semiconductor-thinkschool.avif">
+            </a>
+            <div class="video-time">30:58</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=41iVKxkfxr0&t=1738s">
+                <img src="channel - pictures/thinkschool-pfp.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+            <p class="video-title">
+            Semiconductor is the next OIL & Where India Stands Today in the race? ft. Ashwini Vaishnaw | IBP 51
+        </p>
+        <p class="video-author">
+            Think School
+        </p>
+        <p class="video-stats">
+            396K views &#183; 1 month ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=68ylaeBbdsg">
+                <img class="thumbnail" src="Thumbnails/WTF.avif">
+            </a>
+            <div class="video-time">1:08:34</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=68ylaeBbdsg">
+                <img src="channel - pictures/WTF-PFP.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+            <p class="video-title">
+            The AI Tsunami is Here & Society Isn't Ready | Dario Amodei x Nikhil Kamath | People by WTF
+        </p>
+        <p class="video-author">
+            Nikhil Kamath
+        </p>
+        <p class="video-stats">
+            688k views &#183; 5 Days ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=QY6yHJC2DIE">
+                <img class="thumbnail" src="Thumbnails/raj shamani.avif">
+            </a>
+            <div class="video-time">1:04:11</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=QY6yHJC2DIE">
+                <img src="channel - pictures/Raj - pfp.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+            <p class="video-title">
+            How To Build Billion Dollar AI Business - Elon Musk, Google & Future | Perplexity |FO349 Raj Shamani
+        </p>
+        <p class="video-author">
+            Raj Shamani
+        </p>
+        <p class="video-stats">
+            959k views · 9 months ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=sppVSDGlVg0">
+                 <img class="thumbnail" src="Thumbnails/lastly - thumbnail.avif">
+            </a>
+            <div class="video-time">1:04:11</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=sppVSDGlVg0">
+                 <img src="channel - pictures/lastly - pfp.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+        <p class="video-title">
+            Why Mumbai Is Building India’s Biggest Metro Network Right Now
+        </p>
+        <p class="video-author">
+            Lastly
+        </p>
+        <p class="video-stats">
+            31K views &#183; 1 day ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=hWZhSlL68s0">
+                <img class="thumbnail" src="Thumbnails/dfc - thumbnail.avif">
+            </a>
+            <div class="video-time">7:54</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=hWZhSlL68s0">
+                <img src="channel - pictures/dfc - pfp.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+        <p class="video-title">
+            High Speed Double Stack Container Trains ~ WDFC INDIA
+        </p>
+        <p class="video-author">
+            Nishant Meena
+        </p>
+        <p class="video-stats">
+            2.1M views · 4 years ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=Yutzg2NLwcU">
+                <img class="thumbnail" src="Thumbnails/airbus - thumbnail.avif">
+            </a>
+            <div class="video-time">48:14</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=Yutzg2NLwcU">
+                <img src="channel - pictures/airbus - pfp.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+        <p class="video-title">
+            Giant Aircraft: Manufacturing an Airbus A350 | Mega Manufacturing | Free Documentary
+        </p>
+        <p class="video-author">
+            Free Documentary
+        </p>
+        <p class="video-stats">
+            12M views · 6 years ago
+        </p>
+        </div>
+        </div>
+        </div>
+
+        <div class="video-preview">
+        <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">
+                <img class="thumbnail" src="Thumbnails/llm - thumbnail.webp">
+            </a>
+            <div class="video-time">7:58</div>
+        </div>
+        <div class="video-info-grid">
+        <div class="channel-picture">
+            <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">
+                <img src="channel - pictures/llm - pfp.jpg" class="profile-picture">
+            </a>
+        </div>
+        <div class="video-info">
+        <p class="video-title">
+            Large Language Models explained briefly
+        </p>
+        <p class="video-author">
+            3Blue1Brown
+        </p>
+        <p class="video-stats">
+            5.3M views · 1 year ago
+        </p>
+        </div>
+        </div>
+        </div>
+        </section>
+    </main>
+    </body>
+</html>
